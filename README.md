@@ -11,6 +11,7 @@ Open to risk, quantitative-development and software internships from February 20
 
 ## Work
 
+- **Vigil**: lets a holder of tokenized stocks use them as margin for Phoenix perps on Solana without selling them. The collateral weight follows the market clock, and before a closed period the program hedges with a short instead of selling the position. On Solana mainnet since 4 December 2026, after a guarded launch with one real position at tiny sizes. Built by a team of two for the Solana Perps and Prediction Markets hackathon. Anchor program in Rust, TypeScript keeper, Python risk model; the paper states that the backtest is not a track record. [Repo](https://github.com/BuzzBallz/vigil) · [Paper](https://github.com/BuzzBallz/vigil/blob/main/paper/vigil-paper.pdf) · [Site](https://vigil-demo-six.vercel.app)
 - **Orma**: credit risk for locked-up XRPL lending vaults. Caught a 19.6% impairment the vault's reported value hid; the score is written on-ledger and gates deposits. [Repo](https://github.com/BuzzBallz/orma) · [Live](https://ormaprotocol.com/) · [40 findings](https://github.com/BuzzBallz/orma/blob/main/FINDINGS.md)
 - **Orma Desk**: lends XRP against XRPL vault shares at what the vault would pay out, under a risk mandate, with 2-of-3 escrow, margin calls and a hash-chained decision log. Built on Orma in New York, on Devnet. [Desk](https://ormaprotocol.com/desk) · [Repo](https://github.com/BuzzBallz/orma) · [What was built at the event](https://github.com/BuzzBallz/orma/compare/nyc-start...main)
 - **Trade Forecast**: drag the stop on the chart and the Hyperliquid position resizes so the loss at the stop never exceeds your risk, fees and slippage included. One key sends a protected bracket. Property-tested, testnet only. [Repo](https://github.com/andreagnzz/trade-forecast-public) · [Live](https://trade-forecast-pi.vercel.app)
@@ -27,7 +28,7 @@ Open to risk, quantitative-development and software internships from February 20
 
 ## Stack
 
-TypeScript, Python, Rust, Solidity, SQL · Vue, React, Fastify, PostgreSQL · Vitest, fast-check, Playwright · PyTorch, scikit-learn, Pandas · XRPL, Cardano, Hyperliquid, Solana, Ethereum · LangGraph
+TypeScript, Python, Rust, Solidity, SQL · Vue, React, Fastify, PostgreSQL · Vitest, fast-check, Playwright · PyTorch, scikit-learn, Pandas · XRPL, Cardano, Hyperliquid, Solana (Anchor), Ethereum · LangGraph
 
 ## Contact
 
